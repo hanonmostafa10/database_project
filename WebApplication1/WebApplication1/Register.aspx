@@ -4,9 +4,10 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title>Register</title>
-    <link href="Content/site.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="Content/site.css?v=2" rel="stylesheet" />
 </head>
-<body>
+<body class="auth">
     <form id="form1" runat="server">
         <div class="topbar">
             <a class="brand" href="Default.aspx">Local Delivery Marketplace</a>

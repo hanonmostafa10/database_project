@@ -4,7 +4,8 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title>Local Delivery Marketplace</title>
-    <link href="Content/site.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="Content/site.css?v=2" rel="stylesheet" />
 </head>
 <body>
     <form id="form1" runat="server">
